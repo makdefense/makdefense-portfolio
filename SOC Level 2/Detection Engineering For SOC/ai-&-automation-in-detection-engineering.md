@@ -71,4 +71,8 @@ THM{A1_D3T3CT1ON_ENG}
 
 ## Reflection
 
-> 
+> This lab reinforced my understanding of how automation and artificial intelligence can improve the efficiency and scalability of detection engineering. I learned that automating
+detection rule development can reduce repetitive tasks, accelerate threat detection, and allow security professionals to focus on more complex investigations. I also gained a greater
+appreciation for the importance of human oversight when using AI-generated detection rules, as these rules must be carefully reviewed, validated, and refined to minimize false positives
+and false negatives. This lab strengthened my analytical and technical skills while highlighting the importance of balancing automation with independent critical thinking. The knowledge
+gained from this lab will help me leverage AI responsibly and effectively in detection engineering while preparing me for a professional career in cybersecurity.
